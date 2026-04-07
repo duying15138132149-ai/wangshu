@@ -40,7 +40,7 @@ const pageTitle = computed(() => route.meta.title || '人员管理')
     </aside>
 
     <div class="app-main">
-      <header class="app-header">
+      <!-- <header class="app-header">
         <div class="header-main">
           <p class="header-label">当前页面</p>
           <h2>{{ pageTitle }}</h2>
@@ -58,7 +58,7 @@ const pageTitle = computed(() => route.meta.title || '人员管理')
           </div>
           <RouterLink class="login-link" to="/login">查看登录页</RouterLink>
         </div>
-      </header>
+      </header> -->
 
       <main class="app-content">
         <RouterView />
